@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahe Siddiquee Muhummad Al Mamun — Software Engineering Student</title>
+<meta name="description" content="Portfolio of Mahe Siddiquee Muhummad Al Mamun, a Software Engineering student at Daffodil International University specializing in web development, AI, and problem solving.">
+<meta name="keywords" content="Mahe Siddiquee, Software Engineer, Web Developer, Daffodil International University, Portfolio, Bangladesh">
+<meta name="author" content="Mahe Siddiquee Muhummad Al Mamun">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Mahe Siddiquee Muhummad Al Mamun — Software Engineering Student">
+<meta property="og:description" content="Portfolio showcasing projects, skills, and achievements in software engineering and web development.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/images/profile.jpg">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Stylesheet -->
+<link rel="stylesheet" href="CSS.css">
+</head>
+<body>
+
+<!-- ============ LOADING SCREEN ============ -->
+<div id="loader" class="loader" aria-hidden="true">
+  <div class="loader-terminal">
+    <span class="loader-prompt">&gt;</span>
+    <span id="loaderText" class="loader-text"></span>
+    <span class="loader-cursor">▌</span>
+  </div>
+</div>
+
+<!-- ============ SCROLL PROGRESS BAR ============ -->
+<div id="scrollProgress" class="scroll-progress" role="progressbar" aria-hidden="true"></div>
+
+<!-- ============ PARTICLE / GRID CANVAS ============ -->
+<canvas id="bgCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+<!-- ============ NAVBAR ============ -->
+<header id="navbar" class="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo" aria-label="Home">
+      <span class="nav-logo-bracket">&lt;</span>MSMAM<span class="nav-logo-bracket">/&gt;</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#home" class="nav-link active" data-section="home"><span class="nav-index">00</span>Home</a>
+      <a href="#about" class="nav-link" data-section="about"><span class="nav-index">01</span>About</a>
+      <a href="#skills" class="nav-link" data-section="skills"><span class="nav-index">02</span>Skills</a>
+      <a href="#education" class="nav-link" data-section="education"><span class="nav-index">03</span>Education</a>
+      <a href="#projects" class="nav-link" data-section="projects"><span class="nav-index">04</span>Projects</a>
+      <a href="#experience" class="nav-link" data-section="experience"><span class="nav-index">05</span>Experience</a>
+      <a href="#leadership" class="nav-link" data-section="leadership"><span class="nav-index">06</span>Leadership</a>
+      <a href="#certificates" class="nav-link" data-section="certificates"><span class="nav-index">07</span>Certificates</a>
+      <a href="#achievements" class="nav-link" data-section="achievements"><span class="nav-index">08</span>Achievements</a>
+      <a href="#contact" class="nav-link" data-section="contact"><span class="nav-index">09</span>Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark and light mode" title="Toggle theme">
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+      </button>
+      <button id="hamburger" class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="mainContent">
+
+<!-- ============ HOME / HERO ============ -->
+<section id="home" class="hero">
+  <div class="hero-container">
+
+    <div class="hero-text reveal">
+      <p class="hero-eyebrow">// 00 — welcome</p>
+      <h1 class="hero-name">Mahe Siddiquee<br>Muhummad Al Mamun</h1>
+      <div class="hero-role">
+        <span class="hero-prompt">$</span>
+        <span id="typedText" class="typed-text"></span><span class="typed-cursor">|</span>
+      </div>
+      <p class="hero-desc">Software Engineering student at Daffodil International University, building modern, user-focused digital solutions with clean code and curiosity.</p>
+
+      <div class="hero-buttons">
+        <a href="assets/CV_Mahe_Siddiquee.pdf" class="btn btn-primary" download>
+          <span>Download CV</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
+        </a>
+        <a href="#projects" class="btn btn-outline">
+          <span>View Projects</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m0 0l-6-6m6 6l-6 6"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.79-.25.79-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.02 1.75 2.68 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 015.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .3.21.66.8.55A10.52 10.52 0 0023.5 12c0-6.27-5.23-11.5-11.5-11.5z"/></svg>
+        </a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27zM5.34 7.43a2.07 2.07 0 11.01-4.14 2.07 2.07 0 01-.01 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45C23.2 24 24 23.22 24 22.25V1.75C24 .78 23.2 0 22.22 0z"/></svg>
+        </a>
+        <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.51 1.49-3.9 3.77-3.9 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.44-4.92 8.44-9.94z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="hero-photo-frame">
+        <div class="hero-photo-glow"></div>
+        <img src="https://scontent.fdac138-2.fna.fbcdn.net/v/t39.30808-6/495575610_1350704506195645_3824245146130553447_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx2048x2048&ctp=s206x206&_nc_cat=105&ccb=1-7&_nc_sid=fe5ecc&_nc_eui2=AeGcCDdfKoeVVGaGF-psztTto9UTUUqhnsWj1RNRSqGexSjV08BxD3h7c8sJubsjm9_3ftUF1fb0Z_MZUsOj4oOW&_nc_ohc=dk2VjTgqykkQ7kNvwGCz2lo&_nc_oc=AdpxKdQvioDgUwp7FxKUeNb26kxg6YBetIDftoTOv51SbI-FgIWoYqNyJdHBhJzAIHg&_nc_zt=23&_nc_ht=scontent.fdac138-2.fna&_nc_gid=CmAa8-ClSyzLEHEbTm2M3A&_nc_ss=7b2a8&oh=00_AQGxA3uo_tWiDvmiO8llwu84_5bPKOcdTE11Vr4dE59cVQ&oe=6A759668" alt="Mahe Siddiquee Muhummad Al Mamun" class="hero-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="hero-photo-fallback" aria-hidden="true">MSM</div>
+      </div>
+
+      <div class="hero-terminal">
+        <div class="terminal-bar">
+          <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+          <span class="terminal-title">about-me.sh</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="term-muted">$</span> whoami</p>
+          <p class="term-out">mahe_siddiquee — software_engineering_student</p>
+          <p><span class="term-muted">$</span> cat status.txt</p>
+          <p class="term-out">6th Semester @ Daffodil International University</p>
+          <p><span class="term-muted">$</span> location --show</p>
+          <p class="term-out">Dhaka Cantonment, Bangladesh</p>
+          <p><span class="term-muted">$</span> <span class="term-blink">_</span></p>
+        </div>
+      </div>
+
+      <div class="floating-icon icon-1" aria-hidden="true">&lt;/&gt;</div>
+      <div class="floating-icon icon-2" aria-hidden="true">{ }</div>
+      <div class="floating-icon icon-3" aria-hidden="true">☕</div>
+      <div class="floating-icon icon-4" aria-hidden="true">⚡</div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+    <span>Scroll</span>
+    <svg width="14" height="20" viewBox="0 0 14 20" fill="none"><rect x="1" y="1" width="12" height="18" rx="6" stroke="currentColor" stroke-width="1.5"/><circle class="scroll-dot" cx="7" cy="6" r="1.6" fill="currentColor"/></svg>
+  </a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section">
+  <div class="section-container">
+    <p class="section-eyebrow reveal">// 01 — about</p>
+    <h2 class="section-title reveal">About Me</h2>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>Hi, I'm <strong>Mahe Siddiquee Muhummad Al Mamun</strong> — a passionate and enthusiastic Software Engineering student at Daffodil International University, currently pursuing my BSc in Software Engineering in the 6th semester.</p>
+        <p>Originally from Gaibandha, Bangladesh, I currently live in Dhaka Cantonment.</p>
+        <p>I am passionate about Web Development, Software Development, Artificial Intelligence, Problem Solving, and creating modern digital solutions. I enjoy building user-friendly software while continuously learning new technologies.</p>
+        <p>My goal is to become a professional Software Engineer capable of building scalable and impactful applications.</p>
+
+        <blockquote class="about-quote">
+          "Code with passion, learn with curiosity, and build for the future."
+        </blockquote>
+      </div>
+
+      <div class="about-info reveal">
+        <div class="info-card">
+          <div class="info-row"><span class="info-label">Age</span><span class="info-value">21</span></div>
+          <div class="info-row"><span class="info-label">Nationality</span><span class="info-value">Bangladeshi</span></div>
+          <div class="info-row"><span class="info-label">Location</span><span class="info-value">Dhaka Cantonment, Bangladesh</span></div>
+          <div class="info-row"><span class="info-label">Hometown</span><span class="info-value">Gaibandha</span></div>
+          <div class="info-row"><span class="info-label">Status</span><span class="info-value">BSc in Software Engineering (6th Semester)</span></div>
+          <div class="info-row"><span class="info-label">University</span><span class="info-value">Daffodil International University</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="counters reveal">
+      <div class="counter-card">
+        <span class="counter" data-target="6">0</span><span class="counter-suffix">th</span>
+        <p class="counter-label">Semester</p>
+      </div>
+      <div class="counter-card">
+        <span class="counter" data-target="30">0</span><span class="counter-suffix">+</span>
+        <p class="counter-label">Skills Learned</p>
+      </div>
+      <div class="counter-card">
+        <span class="counter" data-target="1">0</span>
+        <p class="counter-label">Team-Led Project</p>
+      </div>
+      <div class="counter-card">
+        <span class="counter" data-target="5">0</span><span class="counter-suffix">+</span>
+        <p class="counter-label">Certificates</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="section section-alt">
+  <div class="section-container">
+    <p class="section-eyebrow reveal">// 02 — skills</p>
+    <h2 class="section-title reveal">Skills &amp; Tools</h2>
+    <p class="section-sub reveal">A breakdown of what I build with, think with, and am currently exploring.</p>
+
+    <div class="skills-tabs reveal" role="tablist" aria-label="Skill categories">
+      <button class="skill-tab active" data-tab="technical">Technical</button>
+      <button class="skill-tab" data-tab="engineering">Engineering</button>
+      <button class="skill-tab" data-tab="tools">Tools</button>
+      <button class="skill-tab" data-tab="soft">Soft Skills</button>
+      <button class="skill-tab" data-tab="learning">Currently Learning</button>
+    </div>
+
+    <!-- Technical Skills -->
+    <div class="skill-panel active" id="panel-technical">
+      <div class="skill-bars">
+        <div class="skill-bar"><div class="skill-bar-head"><span>HTML5</span><span>95%</span></div><div class="skill-track"><div class="skill-fill" data-percent="95"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-head"><span>CSS3</span><span>90%</span></div><div class="skill-track"><div class="skill-fill" data-percent="90"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-head"><span>JavaScript</span><span>85%</span></div><div class="skill-track"><div class="skill-fill" data-percent="85"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-head"><span>Bootstrap</span><span>80%</span></div><div class="skill-track"><div class="skill-fill" data-percent="80"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-head"><span>Java</span><span>80%</span></div><div class="skill-track"><div class="skill-fill" data-percent="80"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-head"><span>C++</span><span>78%</span></div><div class="skill-track"><div class="skill-fill" data-percent="78"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-head"><span>C</span><span>75%</span></div><div class="skill-track"><div class="skill-fill" data-percent="75"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-head"><span>Python</span><span>78%</span></div><div class="skill-track"><div class="skill-fill" data-percent="78"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-head"><span>PHP</span><span>70%</span></div><div class="skill-track"><div class="skill-fill" data-percent="70"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-head"><span>SQL</span><span>80%</span></div><div class="skill-track"><div class="skill-fill" data-percent="80"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-head"><span>Git &amp; GitHub</span><span>85%</span></div><div class="skill-track"><div class="skill-fill" data-percent="85"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-head"><span>Responsive Design</span><span>88%</span></div><div class="skill-track"><div class="skill-fill" data-percent="88"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-head"><span>OOP</span><span>82%</span></div><div class="skill-track"><div class="skill-fill" data-percent="82"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-head"><span>DSA</span><span>75%</span></div><div class="skill-track"><div class="skill-fill" data-percent="75"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-head"><span>SDLC</span><span>78%</span></div><div class="skill-track"><div class="skill-fill" data-percent="78"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-head"><span>Software Testing</span><span>72%</span></div><div class="skill-track"><div class="skill-fill" data-percent="72"></div></div></div>
+      </div>
+    </div>
+
+    <!-- Engineering Skills -->
+    <div class="skill-panel" id="panel-engineering">
+      <div class="chip-grid">
+        <span class="chip">Problem Solving</span>
+        <span class="chip">Algorithm Design</span>
+        <span class="chip">Requirement Analysis</span>
+        <span class="chip">Database Design</span>
+        <span class="chip">Debugging</span>
+        <span class="chip">System Design</span>
+        <span class="chip">API Integration</span>
+      </div>
+    </div>
+
+    <!-- Tools -->
+    <div class="skill-panel" id="panel-tools">
+      <div class="chip-grid">
+        <span class="chip">VS Code</span>
+        <span class="chip">Code::Blocks</span>
+        <span class="chip">Eclipse</span>
+        <span class="chip">IntelliJ IDEA</span>
+        <span class="chip">GitHub</span>
+        <span class="chip">MySQL</span>
+        <span class="chip">XAMPP</span>
+        <span class="chip">Ubuntu</span>
+        <span class="chip">VirtualBox</span>
+        <span class="chip">MS Office</span>
+      </div>
+    </div>
+
+    <!-- Soft Skills -->
+    <div class="skill-panel" id="panel-soft">
+      <div class="chip-grid">
+        <span class="chip">Leadership</span>
+        <span class="chip">Communication</span>
+        <span class="chip">Teamwork</span>
+        <span class="chip">Critical Thinking</span>
+        <span class="chip">Quick Learning</span>
+        <span class="chip">Creativity</span>
+        <span class="chip">Time Management</span>
+        <span class="chip">Adaptability</span>
+      </div>
+    </div>
+
+    <!-- Currently Learning -->
+    <div class="skill-panel" id="panel-learning">
+      <div class="chip-grid">
+        <span class="chip chip-learning">React</span>
+        <span class="chip chip-learning">Node.js</span>
+        <span class="chip chip-learning">Express</span>
+        <span class="chip chip-learning">MongoDB</span>
+        <span class="chip chip-learning">REST API</span>
+        <span class="chip chip-learning">Artificial Intelligence</span>
+        <span class="chip chip-learning">Machine Learning</span>
+        <span class="chip chip-learning">Cloud Computing</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section id="education" class="section">
+  <div class="section-container">
+    <p class="section-eyebrow reveal">// 03 — education</p>
+    <h2 class="section-title reveal">Education Timeline</h2>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-marker">03</div>
+        <div class="timeline-card">
+          <span class="timeline-tag">In Progress</span>
+          <h3>Bachelor of Science — Software Engineering</h3>
+          <p class="timeline-org">Daffodil International University</p>
+          <p class="timeline-detail">Currently in the 6th semester, focusing on software design, development practices, and applied engineering coursework.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-marker">02</div>
+        <div class="timeline-card">
+          <span class="timeline-tag timeline-tag-done">Completed</span>
+          <h3>Higher Secondary Certificate — Science</h3>
+          <p class="timeline-org">Adamjee Cantonment College</p>
+          <p class="timeline-detail">Graduated with a GPA of 5.00 in the Science group.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-marker">01</div>
+        <div class="timeline-card">
+          <span class="timeline-tag timeline-tag-done">Completed</span>
+          <h3>Secondary School Certificate — Science</h3>
+          <p class="timeline-org">Adamjee Cantonment Public School</p>
+          <p class="timeline-detail">Graduated with a GPA of 5.00 in the Science group.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="section section-alt">
+  <div class="section-container">
+    <p class="section-eyebrow reveal">// 04 — projects</p>
+    <h2 class="section-title reveal">Projects</h2>
+    <p class="section-sub reveal">Selected work built through hands-on practice and team collaboration.</p>
+
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <div class="project-card-glow"></div>
+        <div class="project-card-head">
+          <span class="project-role">Team Leader</span>
+          <h3>Unicluster AI</h3>
+        </div>
+        <p class="project-desc">Participated in an AI Hackathon and developed an AI-powered platform called Unicluster AI. Collaborated with teammates on planning, UI/UX, frontend development, feature implementation, and software engineering practices.</p>
+        <div class="project-tags">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">Git</span>
+          <span class="chip">GitHub</span>
+          <span class="chip">AI Tools</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="project-link">View Code
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m0 0l-6-6m6 6l-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card project-card-placeholder reveal">
+        <div class="project-card-head">
+          <span class="project-role">In Progress</span>
+          <h3>Next Build</h3>
+        </div>
+        <p class="project-desc">More projects are on the way as I continue applying React, Node.js, and REST APIs to real-world problems. Check back soon.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="section">
+  <div class="section-container">
+    <p class="section-eyebrow reveal">// 05 — experience</p>
+    <h2 class="section-title reveal">Work Experience</h2>
+
+    <div class="empty-state reveal">
+      <div class="empty-state-icon">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/><path d="M3 13h18"/></svg>
+      </div>
+      <h3>Currently seeking Internship and Software Engineering opportunities.</h3>
+      <p>No professional work experience yet — I'm actively looking to apply my skills in a real engineering team. Open to internships, junior roles, and collaborative projects.</p>
+      <a href="#contact" class="btn btn-outline">Get In Touch</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LEADERSHIP ============ -->
+<section id="leadership" class="section section-alt">
+  <div class="section-container">
+    <p class="section-eyebrow reveal">// 06 — leadership</p>
+    <h2 class="section-title reveal">Leadership &amp; Responsibilities</h2>
+
+    <div class="leadership-grid">
+      <div class="leadership-card leadership-card-wide reveal">
+        <h3>Team Leader — AI Hackathon Project</h3>
+        <ul class="leadership-list">
+          <li>Led project planning and coordination.</li>
+          <li>Delegated responsibilities across the team.</li>
+          <li>Managed deadlines under time pressure.</li>
+          <li>Collaborated closely with teammates.</li>
+          <li>Presented project ideas to judges and peers.</li>
+        </ul>
+      </div>
+
+      <div class="leadership-card reveal">
+        <h3>Student Team Collaboration</h3>
+        <p>Worked consistently within cross-functional student teams on academic and extracurricular initiatives.</p>
+      </div>
+    </div>
+
+    <div class="chip-grid reveal" style="margin-top: 2rem;">
+      <span class="chip">Problem Solving</span>
+      <span class="chip">Leadership</span>
+      <span class="chip">Project Management</span>
+      <span class="chip">Communication</span>
+      <span class="chip">Decision Making</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATES ============ -->
+<section id="certificates" class="section">
+  <div class="section-container">
+    <p class="section-eyebrow reveal">// 07 — certificates</p>
+    <h2 class="section-title reveal">Certificates</h2>
+
+    <div class="cert-grid">
+      <div class="cert-card reveal">
+        <div class="cert-icon">🏆</div>
+        <h3>Science Festival</h3>
+        <p class="cert-badge">1st Place</p>
+        <p class="cert-meta">Notre Dame College Science Festival, 2019</p>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon">🎙️</div>
+        <h3>Inter Cantonment Debate Festival</h3>
+        <p class="cert-badge">Runner-up</p>
+        <p class="cert-meta">2022</p>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon">🧭</div>
+        <h3>Senior Patrol Leader</h3>
+        <p class="cert-badge">Scouting Certificate</p>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon">🏐</div>
+        <h3>Volleyball Champion</h3>
+        <p class="cert-badge">Best Player Award</p>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon">🤖</div>
+        <h3>AI Hackathon</h3>
+        <p class="cert-badge">Participant</p>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon">📜</div>
+        <h3>Academic Certificates</h3>
+        <p class="cert-badge">Various Awards</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section id="achievements" class="section section-alt">
+  <div class="section-container">
+    <p class="section-eyebrow reveal">// 08 — achievements</p>
+    <h2 class="section-title reveal">Achievements</h2>
+
+    <div class="achievements-grid">
+      <div class="achievement-card reveal">
+        <span class="achievement-mark">1st</span>
+        <h3>Science Festival</h3>
+      </div>
+      <div class="achievement-card reveal">
+        <span class="achievement-mark">2nd</span>
+        <h3>Debate Competition</h3>
+      </div>
+      <div class="achievement-card reveal">
+        <span class="achievement-mark">★</span>
+        <h3>Best Volleyball Player</h3>
+      </div>
+      <div class="achievement-card reveal">
+        <span class="achievement-mark">AI</span>
+        <h3>Hackathon Participation</h3>
+      </div>
+      <div class="achievement-card reveal">
+        <span class="achievement-mark">✓</span>
+        <h3>Leadership Awards</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="section">
+  <div class="section-container">
+    <p class="section-eyebrow reveal">// 09 — contact</p>
+    <h2 class="section-title reveal">Get In Touch</h2>
+    <p class="section-sub reveal">Have an opportunity, a project, or just want to say hello? My inbox is open.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <a href="mailto:mahesiddiquee05@gmail.com" class="contact-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 6 10-6"/></svg>
+          <div><span class="contact-label">Email</span><span class="contact-value">mahesiddiquee05@gmail.com</span></div>
+        </a>
+        <a href="mailto:mahesiddiquee@gmail.com" class="contact-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 6 10-6"/></svg>
+          <div><span class="contact-label">Alternative Email</span><span class="contact-value">mahesiddiquee@gmail.com</span></div>
+        </a>
+        <a href="tel:+8801991407775" class="contact-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.362 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          <div><span class="contact-label">Phone</span><span class="contact-value">+880 1991 407775</span></div>
+        </a>
+        <div class="contact-item contact-item-static">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div><span class="contact-label">Location</span><span class="contact-value">Dhaka Cantonment, Bangladesh</span></div>
+        </div>
+
+        <div class="hero-socials contact-socials">
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.79-.25.79-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.02 1.75 2.68 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 015.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .3.21.66.8.55A10.52 10.52 0 0023.5 12c0-6.27-5.23-11.5-11.5-11.5z"/></svg>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27zM5.34 7.43a2.07 2.07 0 11.01-4.14 2.07 2.07 0 01-.01 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45C23.2 24 24 23.22 24 22.25V1.75C24 .78 23.2 0 22.22 0z"/></svg>
+          </a>
+          <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.51 1.49-3.9 3.77-3.9 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.44-4.92 8.44-9.94z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <form id="contactForm" class="contact-form reveal" novalidate>
+        <div class="form-group">
+          <label for="cf-name">Name</label>
+          <input type="text" id="cf-name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label for="cf-email">Email</label>
+          <input type="email" id="cf-email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="cf-subject">Subject</label>
+          <input type="text" id="cf-subject" name="subject" placeholder="What's this about?" required>
+        </div>
+        <div class="form-group">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary form-submit">
+          <span>Send Message</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+        </button>
+        <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <a href="#home" class="nav-logo"><span class="nav-logo-bracket">&lt;</span>MSMAM<span class="nav-logo-bracket">/&gt;</span></a>
+      <p>Software Engineering student building thoughtful, modern digital experiences.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Social</h4>
+      <div class="hero-socials">
+        <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.79-.25.79-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.02 1.75 2.68 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 015.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .3.21.66.8.55A10.52 10.52 0 0023.5 12c0-6.27-5.23-11.5-11.5-11.5z"/></svg>
+        </a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27zM5.34 7.43a2.07 2.07 0 11.01-4.14 2.07 2.07 0 01-.01 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45C23.2 24 24 23.22 24 22.25V1.75C24 .78 23.2 0 22.22 0z"/></svg>
+        </a>
+        <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.51 1.49-3.9 3.77-3.9 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.44-4.92 8.44-9.94z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Mahe Siddiquee Muhummad Al Mamun. All rights reserved.</p>
+    <p>Designed and Developed by <strong>Mahe Siddiquee Muhummad Al Mamun</strong></p>
+  </div>
+</footer>
+
+<!-- ============ BACK TO TOP ============ -->
+<button id="backToTop" class="back-to-top" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="JAVA.js"></script>
+</body>
+</html>
